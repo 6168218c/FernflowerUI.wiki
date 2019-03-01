@@ -15,6 +15,10 @@ Special Thanks:
 @hzyangjc -For introducing the project
 @Microsoft -For creating Microsoft Foundation Classes
 
+And, of course, everyone that has downloaded the app and supported our ideas!
+
+If I missed anyone please inform me!
+
 ## FAQ
 
 ERROR: Archive file or some parts of its content invalid (WIP)
