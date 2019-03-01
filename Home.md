@@ -10,7 +10,8 @@ It's written in C++ with MFC library,however,you need to install [JRE](https://w
 
 Its user interface was designed based on [JD-GUI](https://github.com/java-decompiler/jd-gui) and [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus).
 
-Special Thanks:
+### Special Thanks:
+
 @lokha -For giving many useful suggestions,reporting bugs and so on
 @hzyangjc -For introducing the project
 @Microsoft -For creating Microsoft Foundation Classes
