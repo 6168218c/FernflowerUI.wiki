@@ -13,7 +13,9 @@ Its user interface was designed based on [JD-GUI](https://github.com/java-decomp
 ### Special Thanks:
 
 @lokha -For giving many useful suggestions,reporting bugs and so on
+
 @hzyangjc -For introducing the project
+
 @Microsoft -For creating Microsoft Foundation Classes
 
 And, of course, everyone that has downloaded the app and supported our ideas!
